@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinemaHub — Афиша фильмов</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">🎬 CinemaHub</a>
+      <nav class="nav">
+        <a href="#movies">Афиша</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button id="theme-toggle" class="btn-icon" aria-label="Переключить тему">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Лучшие фильмы недели</h1>
+        <p>Подборки, трейлеры и честные рецензии. Выбирайте кино на любой вкус.</p>
+        <a href="#movies" class="btn btn--primary">Смотреть афишу</a>
+      </div>
+    </section>
+
+    <section id="movies" class="movies">
+      <div class="container">
+        <h2>Популярные фильмы</h2>
+        <div class="movie-grid" id="movie-grid">
+          <!-- Карточки добавляются через JS -->
+        </div>
+        <button id="show-more" class="btn btn--outline">Показать еще</button>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Связаться с нами</h2>
+        <form id="contact-form" class="form" novalidate>
+          <div class="form__group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+            <span class="form__error" id="email-error">Введите корректный email</span>
+          </div>
+          <div class="form__group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Ваш вопрос или предложение..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <p class="form__status" id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 CinemaHub. Все права защищены.</p>
+      <div class="socials">
+        <a href="#">Telegram</a>
+        <a href="#">VK</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
